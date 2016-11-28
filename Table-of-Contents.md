@@ -1,3 +1,4 @@
 Table of Contents
-* A list of fixtures for creating things in Openshift
+* 
 
+[Fixtures](/benjaminapetersen/origin/wiki/Fixtures)
