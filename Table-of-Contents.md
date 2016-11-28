@@ -1,4 +1,2 @@
 Table of Contents
-* 
-
-[Fixtures](/benjaminapetersen/origin/wiki/Fixtures)
+* [Fixtures](/benjaminapetersen/origin/wiki/Fixtures)
